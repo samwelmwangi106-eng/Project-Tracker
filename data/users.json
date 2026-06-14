@@ -1,0 +1,14 @@
+[
+    {
+        "user_id": 1,
+        "name": "Samwel",
+        "email": "sam@gmail.com",
+        "project_count": 4
+    },
+    {
+        "user_id": 2,
+        "name": "Mwangi",
+        "email": "mwangi@gmail.com",
+        "project_count": 1
+    }
+]
